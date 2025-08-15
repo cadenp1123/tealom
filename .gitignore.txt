@@ -1,0 +1,6 @@
+# Ignore everything
+/*
+
+# But keep the scripts folder and its contents
+!/scripts/
+!/scripts/**
